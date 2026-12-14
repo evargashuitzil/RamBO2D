@@ -1,0 +1,438 @@
+Working in directory: /tscc/nfs/home/evargashuitzil/RamBO_gemini_mu0_500samples
+Starting sample 26 at Mon Nov 30 10:23:53 PM PST 2026 on tscc-1-16
+ RamBO mode
+ Reading startup model from BL_ITER21.iter...
+  Fast Occam: RMS Threshold =  0.85 (exit on  15.0% decrease)
+   Target Misfit:   1.100000    
+   Converged Flag:           1
+ using sample id:           26
+  
+ Reading data from gemini_data.dat...
+ # Receivers:            16
+ # Data:                338
+  
+ Reading model from gemini.model...
+ # Exceptions:            0
+  
+ station position    node number     actual position
+         8514.             13                8514.
+        10526.             29               10514.
+        11448.             36               11389.
+        11944.             40               11889.
+        12767.             47               12764.
+        13406.             52               13389.
+        14144.             58               14139.
+        14871.             64               14889.
+        15540.             69               15514.
+        16278.             75               16264.
+        16868.             80               16889.
+        17594.             86               17639.
+        18184.             90               18139.
+        19795.            103               19764.
+        21270.            115               21264.
+        22628.            126               22639.
+  
+         137  x           55  FE mesh read
+        2317  model parameters defined
+   nd =         338 , nParams =        2317
+ Major I/O accomplished:
+   sit back and relax.......
+  Running RamBO
+  Fixed mu value =  0.0000000E+00
+First 10 initial parameters:   -0.099234   -0.099235   -0.099238   -0.099236   -0.099237    0.064166    0.064167   -0.352063   -0.367524   -0.367528
+ Processing sample ID =          26
+          30
+  nPTerms        4574
+ generating RamBO perturbations
+ Perturbations are done! 
+ rlast from blocky model   91.29378    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  2.1046845E-02     48.86681    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    1.445332    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         145
+  
+   Fwd model resistivity range:  2.2550359E-02     186.1870    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.623630       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   1.623630     Roughness:   105.6625    
+  ------------------------------
+  ITERATION  =           1
+  RMS MISFIT =    1.623630    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    105.6625    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  0.1573901    
+  What is the roughness change in %?   15.73901     %
+ Previous roughness updated to   105.6625    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  2.2550359E-02     186.1870    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    1.787780    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         135
+  
+   Fwd model resistivity range:  4.4606887E-03     6.682035    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   3.953649       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   3.953649     Roughness:   86.77838    
+  ------------------------------
+  ITERATION  =           2
+  RMS MISFIT =    3.953649    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    86.77838    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  0.1787212    
+  What is the roughness change in %?   17.87212     %
+ Previous roughness updated to   86.77838    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  4.4606887E-03     6.682035    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    4.093525    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         138
+  
+   Fwd model resistivity range:  5.5311322E-03     7.225129    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   2.399508       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   86.77838    
+      Current Roughness  =   130.5447    
+      New step factor    =   2.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         138
+  
+   Fwd model resistivity range:  1.9903053E-02     4.340610    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   2.087601       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   2.087601     Roughness:   68.53704    
+  ------------------------------
+  ITERATION  =           3
+  RMS MISFIT =    2.087601    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    68.53704    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  0.2102060    
+  What is the roughness change in %?   21.02061     %
+ Previous roughness updated to   68.53704    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  1.9903053E-02     4.340610    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    2.257000    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         204
+  
+   Fwd model resistivity range:  1.0538644E-04     4.389861    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.755521       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   68.53704    
+      Current Roughness  =   159.7624    
+      New step factor    =   2.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         204
+  
+   Fwd model resistivity range:  4.0427162E-03     4.360393    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.560432       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   68.53704    
+      Current Roughness  =   85.96349    
+      New step factor    =   4.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         204
+  
+   Fwd model resistivity range:  1.8111965E-02     4.349159    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.767532       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   68.53704    
+      Current Roughness  =   70.20370    
+      New step factor    =   8.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         204
+  
+   Fwd model resistivity range:  2.0106154E-02     4.343863    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.916243       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   1.916243     Roughness:   67.60873    
+  ------------------------------
+  ITERATION  =           4
+  RMS MISFIT =    1.916243    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    67.60873    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  1.3544708E-02
+  What is the roughness change in %?   1.354471     %
+ Previous roughness updated to   67.60873    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  2.0106154E-02     4.343863    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    2.094897    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         176
+  
+   Fwd model resistivity range:  1.8685075E-02     13.25900    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.435866       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   67.60873    
+      Current Roughness  =   90.85506    
+      New step factor    =   2.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         176
+  
+   Fwd model resistivity range:  2.1875151E-02     6.388246    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.476731       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   67.60873    
+      Current Roughness  =   68.34406    
+      New step factor    =   4.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         176
+  
+   Fwd model resistivity range:  2.0972010E-02     4.434706    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.653515       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   1.653515     Roughness:   65.25446    
+  ------------------------------
+  ITERATION  =           5
+  RMS MISFIT =    1.653515    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    65.25446    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  3.4821887E-02
+  What is the roughness change in %?   3.482189     %
+ Previous roughness updated to   65.25446    
+ Entering blockyOccam with fixed mu
+  Constructing WJ and dhat...
+ entering to MAKJDHAT
+  
+   Fwd model resistivity range:  2.0972010E-02     4.434706    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ doing RamBO
+  Starting Misfit =    1.849510    
+  Using Fixed Mu =   0.0000000E+00
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         177
+  
+   Fwd model resistivity range:  3.3818053E-03     5.174060    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.352769       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   65.25446    
+      Current Roughness  =   114.3380    
+      New step factor    =   2.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         177
+  
+   Fwd model resistivity range:  2.2368938E-02     4.782028    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.376575       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   65.25446    
+      Current Roughness  =   78.46334    
+      New step factor    =   4.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         177
+  
+   Fwd model resistivity range:  2.1852231E-02     4.604628    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.481047       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   65.25446    
+      Current Roughness  =   69.02567    
+      New step factor    =   8.000000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         177
+  
+   Fwd model resistivity range:  2.1407593E-02     4.518607    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.558503       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   65.25446    
+      Current Roughness  =   66.43175    
+      New step factor    =   16.00000    
+ PMU from iter file  0.0000000E+00
+ Entering TOFMU for FixedValMu
+ FixedValMu inside TOFMU_SB_FixedMu   1.000000    
+ Entering Bregman Split
+ Split Bregman converged at iteration         177
+  
+   Fwd model resistivity range:  2.1188680E-02     4.476460    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.603799       Mu:   1.000000    
+ Computing Roughness...
+ === ENTERING FNDRUF_del_mat (just passing del_mat) ===
+ using global variable del_mat. with size        4574
+ Computing Model Stepsize...
+ Leaving Blocky Occam Fixed Mu Mode
+ Final RMS:   1.603799     Roughness:   65.66604    
+  ------------------------------
+  ITERATION  =           6
+  RMS MISFIT =    1.603799    
+  FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+  ROUGHNESS  =    65.66604    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  6.3072364E-03
+  What is the roughness change in %?  0.6307237     %
+  Fixed Mu solution converged in roughness!  Done.
+  Final RMS misfit =    1.603799    
+  Final roughness =    65.66604    
+ Sample           26  completed and saved as SAMPLE26
+ Final iteration:            6
+ Final misfit:    1.603799    
+ Final roughness:    65.66604    
+Completed sample 26 at Mon Nov 30 10:48:17 PM PST 2026
+Output files created in: /tscc/nfs/home/evargashuitzil/RamBO_gemini_mu0_500samples

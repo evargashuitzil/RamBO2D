@@ -1,0 +1,163 @@
+Working in directory: /tscc/nfs/home/evargashuitzil/RTO_gemini_mu0p3_500samples
+Starting sample 347 at Tue Dec  1 07:29:39 AM PST 2026 on tscc-13-20
+ RTO-Occam mode
+ Reading startup model from OCC_ITER17.iter...
+  Fast Occam: RMS Threshold =  0.85 (exit on  15.0% decrease)
+   Target Misfit:   1.100000    
+   Converged Flag:           1
+ using sample id:          347
+  
+ Reading data from gemini_data.dat...
+ # Receivers:            16
+ # Data:                338
+  
+ Reading model from gemini.model...
+ # Exceptions:            0
+  
+ station position    node number     actual position
+         8514.             13                8514.
+        10526.             29               10514.
+        11448.             36               11389.
+        11944.             40               11889.
+        12767.             47               12764.
+        13406.             52               13389.
+        14144.             58               14139.
+        14871.             64               14889.
+        15540.             69               15514.
+        16278.             75               16264.
+        16868.             80               16889.
+        17594.             86               17639.
+        18184.             90               18139.
+        19795.            103               19764.
+        21270.            115               21264.
+        22628.            126               22639.
+  
+         137  x           55  FE mesh read
+        2317  model parameters defined
+   nd =         338 , nParams =        2317
+ Major I/O accomplished:
+   sit back and relax.......
+  Running RTO Occam
+  Fixed mu value =  0.3000000    
+First 10 initial parameters:    0.031883    0.048002    0.074780    0.111036    0.173113    0.269784   -0.001382   -0.135443   -0.260810   -0.381973
+ Processing sample ID =         347
+          30
+  nPTerms        4574
+ generating RTO perturbations
+ Perturbations are done! 
+ rlast from the smooth model   32.70843    
+ Entering Occam with fixed mu
+  Entering Occam with fixed mu...
+  Constructing Derivative Dependent Matrices...
+  
+   Fwd model resistivity range:  6.1876532E-02     23.42783    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ Doing RTO-Occam
+  Starting Misfit =    1.477273    
+  Starting Mu     =    1.995262    
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.3000000    
+  Doing RTO (we are inside TOFMU)
+  
+   Fwd model resistivity range:  1.6983109E-02     57.19320    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   2.871002       Mu:   1.995262    
+ Computing Roughness...
+ Computing Model Stepsize...
+ Leaving Occam Fixed Mu Mode
+ Final RMS:   2.871002     Roughness:   1163.016    
+  ------------------------------
+  ITERATION  =           1
+  RMS MISFIT =    2.871002    
+  FIXED MU   =    1.995262      (log10 =  0.3000000     )
+  ROUGHNESS  =    1163.016    
+  ------------------------------
+  
+ convergence check
+  Roughness change?   34.55708    
+  What is the roughness change in %?   3455.708     %
+ Previous roughness updated to   1163.016    
+ Entering Occam with fixed mu
+  Entering Occam with fixed mu...
+  Constructing Derivative Dependent Matrices...
+  
+   Fwd model resistivity range:  1.6983109E-02     57.19320    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ Doing RTO-Occam
+  Starting Misfit =    2.956321    
+  Starting Mu     =    1.995262    
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.3000000    
+  Doing RTO (we are inside TOFMU)
+  
+   Fwd model resistivity range:  3.4773171E-02     51.53302    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.398923       Mu:   1.995262    
+ Computing Roughness...
+ Computing Model Stepsize...
+ Leaving Occam Fixed Mu Mode
+ Final RMS:   1.398923     Roughness:   1134.922    
+  ------------------------------
+  ITERATION  =           2
+  RMS MISFIT =    1.398923    
+  FIXED MU   =    1.995262      (log10 =  0.3000000     )
+  ROUGHNESS  =    1134.922    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  2.4156881E-02
+  What is the roughness change in %?   2.415688     %
+ Previous roughness updated to   1134.922    
+ Entering Occam with fixed mu
+  Entering Occam with fixed mu...
+  Constructing Derivative Dependent Matrices...
+  
+   Fwd model resistivity range:  3.4773171E-02     51.53302    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+ Doing RTO-Occam
+  Starting Misfit =    1.564807    
+  Starting Mu     =    1.995262    
+  Constructing Penalty Matrix...
+  # Penalty Terms =     4574 (Possible = 5368489)
+ PMU from iter file  0.3000000    
+  Doing RTO (we are inside TOFMU)
+  
+   Fwd model resistivity range:  2.0719560E-02     46.81766    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.286140       Mu:   1.995262    
+ Computing Roughness...
+  ROUGHNESS GROWING! Cutting step size and recalculating
+      Previous Roughness =   1134.922    
+      Current Roughness  =   1157.488    
+      New step factor    =   2.000000    
+ PMU from iter file  0.3000000    
+  Doing RTO (we are inside TOFMU)
+  
+   Fwd model resistivity range:  2.6841847E-02     48.02191    
+   Freq #:   1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17  
+   Misfit:   1.292859       Mu:   1.995262    
+ Computing Roughness...
+ Computing Model Stepsize...
+ Leaving Occam Fixed Mu Mode
+ Final RMS:   1.292859     Roughness:   1144.776    
+  ------------------------------
+  ITERATION  =           3
+  RMS MISFIT =    1.292859    
+  FIXED MU   =    1.995262      (log10 =  0.3000000     )
+  ROUGHNESS  =    1144.776    
+  ------------------------------
+  
+ convergence check
+  Roughness change?  8.6828647E-03
+  What is the roughness change in %?  0.8682865     %
+  Fixed Mu solution converged in roughness!  Done.
+  Final RMS misfit =    1.292859    
+  Final roughness =    1144.776    
+ Sample          347  completed and saved as SAMPLE347
+ Final iteration:            3
+ Final misfit:    1.292859    
+ Final roughness:    1144.776    
+Completed sample 347 at Tue Dec  1 07:29:44 AM PST 2026
+Output files created in: /tscc/nfs/home/evargashuitzil/RTO_gemini_mu0p3_500samples

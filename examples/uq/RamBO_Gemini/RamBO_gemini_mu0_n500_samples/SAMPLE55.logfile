@@ -1,0 +1,25 @@
+ =========================================
+ RamBO Sample ID:           55
+ Fixed Mu Value:   0.0000000E+00
+ =========================================
+  
+ Starting roughness from previous model:   91.29378    
+ Entering blockyOccam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.426462    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   1.636514      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    1.636514    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    90.94957    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    1.636514    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    90.94957    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    1.636514    
+  Final roughness =    90.94957    
+  Final roughness change =   0.3770331     %

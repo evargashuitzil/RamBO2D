@@ -1,0 +1,57 @@
+ =========================================
+ RamBO Sample ID:          326
+ Fixed Mu Value:   0.0000000E+00
+ =========================================
+  
+ Starting roughness from previous model:   91.29378    
+ Entering blockyOccam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.436055    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   2.364421      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    2.364421    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    72.21509    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    2.364421    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    72.21509    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   72.21509    
+ Entering blockyOccam with fixed mu for iteration           2
+ STARTING R.M.S. =    2.538034    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   3.899539      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    3.899539    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    65.12484    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    3.899539    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    65.12484    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   65.12484    
+ Entering blockyOccam with fixed mu for iteration           3
+ STARTING R.M.S. =    4.019686    
+ ** ITERATION            3  **
+ TOFMU: MISFIT =   4.039876      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    4.039876    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    64.91549    
+  
+ --- Iteration            3  ---
+ RMS MISFIT =    4.039876    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    64.91549    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    4.039876    
+  Final roughness =    64.91549    
+  Final roughness change =   0.3214604     %

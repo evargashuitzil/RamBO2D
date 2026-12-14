@@ -1,0 +1,57 @@
+ =========================================
+ RTO Sample ID:          467
+ Fixed Mu Value:   0.3000000    
+ =========================================
+  
+ Starting roughness from previous model:   32.70843    
+ Entering Occam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.622947    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   5.038237      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    5.038237    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1144.046    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    5.038237    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1144.046    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1144.046    
+ Entering Occam with fixed mu for iteration           2
+ STARTING R.M.S. =    5.155313    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   2.008853      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    2.008853    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1121.963    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    2.008853    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1121.963    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1121.963    
+ Entering Occam with fixed mu for iteration           3
+ STARTING R.M.S. =    2.249433    
+ ** ITERATION            3  **
+ TOFMU: MISFIT =   1.776785      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    1.776785    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1132.595    
+  
+ --- Iteration            3  ---
+ RMS MISFIT =    1.776785    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1132.595    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    1.776785    
+  Final roughness =    1132.595    
+  Final roughness change =   0.9476647     %

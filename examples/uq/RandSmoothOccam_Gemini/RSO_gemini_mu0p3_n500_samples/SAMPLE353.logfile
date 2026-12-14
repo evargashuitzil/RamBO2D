@@ -1,0 +1,64 @@
+ =========================================
+ RTO Sample ID:          353
+ Fixed Mu Value:   0.3000000    
+ =========================================
+  
+ Starting roughness from previous model:   32.70843    
+ Entering Occam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.461609    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   2.298129      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    2.298129    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1109.542    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    2.298129    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1109.542    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1109.542    
+ Entering Occam with fixed mu for iteration           2
+ STARTING R.M.S. =    2.473145    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   1.920212      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    1.920212    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1090.544    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    1.920212    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1090.544    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1090.544    
+ Entering Occam with fixed mu for iteration           3
+ STARTING R.M.S. =    2.064618    
+ ** ITERATION            3  **
+ TOFMU: MISFIT =   3.626939      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    3.626939    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS PROBLEMS, CUTTING STEP SIZE
+ Previous Roughness:   1090.544     Current:   1114.069    
+ Step size factor before cut:   1.000000    
+ TOFMU: MISFIT =   2.105887      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    2.105887    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1097.263    
+  
+ --- Iteration            3  ---
+ RMS MISFIT =    2.105887    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1097.263    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    2.105887    
+  Final roughness =    1097.263    
+  Final roughness change =   0.6160578     %

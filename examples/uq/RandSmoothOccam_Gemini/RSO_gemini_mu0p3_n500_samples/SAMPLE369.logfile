@@ -1,0 +1,48 @@
+ =========================================
+ RTO Sample ID:          369
+ Fixed Mu Value:   0.3000000    
+ =========================================
+  
+ Starting roughness from previous model:   32.70843    
+ Entering Occam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.382898    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   3.045872      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    3.045872    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1177.027    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    3.045872    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1177.027    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1177.027    
+ Entering Occam with fixed mu for iteration           2
+ STARTING R.M.S. =    3.082104    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   3.688652      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    3.688652    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS PROBLEMS, CUTTING STEP SIZE
+ Previous Roughness:   1177.027     Current:   1190.082    
+ Step size factor before cut:   1.000000    
+ TOFMU: MISFIT =   1.993767      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    1.993767    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1175.515    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    1.993767    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1175.515    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    1.993767    
+  Final roughness =    1175.515    
+  Final roughness change =   0.1284769     %

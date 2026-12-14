@@ -1,0 +1,41 @@
+ =========================================
+ RamBO Sample ID:          391
+ Fixed Mu Value:   0.0000000E+00
+ =========================================
+  
+ Starting roughness from previous model:   91.29378    
+ Entering blockyOccam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.508960    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   2.247101      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    2.247101    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    60.60860    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    2.247101    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    60.60860    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   60.60860    
+ Entering blockyOccam with fixed mu for iteration           2
+ STARTING R.M.S. =    2.365221    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   4.153981      AMU =  0.0000000E+00
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    4.153981    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    60.68045    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    4.153981    
+ FIXED MU   =    1.000000      (log10 =  0.0000000E+00 )
+ ROUGHNESS  =    60.68045    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    4.153981    
+  Final roughness =    60.68045    
+  Final roughness change =   0.1185472     %

@@ -1,0 +1,55 @@
+ =========================================
+ RTO Sample ID:          237
+ Fixed Mu Value:   0.3000000    
+ =========================================
+  
+ Starting roughness from previous model:   32.70843    
+ Entering Occam with fixed mu for iteration           1
+ STARTING R.M.S. =    1.527438    
+ ** ITERATION            1  **
+ TOFMU: MISFIT =   6.828866      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    6.828866    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1135.039    
+  
+ --- Iteration            1  ---
+ RMS MISFIT =    6.828866    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1135.039    
+ CONVERGENCE FLAG =            0
+  
+ Updated previous roughness to:   1135.039    
+ Entering Occam with fixed mu for iteration           2
+ STARTING R.M.S. =    6.871298    
+ ** ITERATION            2  **
+ TOFMU: MISFIT =   43.92998      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    43.92998    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS PROBLEMS, CUTTING STEP SIZE
+ Previous Roughness:   1135.039     Current:   1314.172    
+ Step size factor before cut:   1.000000    
+ TOFMU: MISFIT =   13.04758      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    13.04758    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS PROBLEMS, CUTTING STEP SIZE
+ Previous Roughness:   1135.039     Current:   1169.934    
+ Step size factor before cut:   2.000000    
+ TOFMU: MISFIT =   4.797698      AMU =  0.3000000    
+ FIXED MU CALCULATION COMPLETE
+ RESULTING RMS MISFIT =    4.797698    
+ USING            1  FORWARD CALCULATION
+ ROUGHNESS IS =    1138.819    
+  
+ --- Iteration            2  ---
+ RMS MISFIT =    4.797698    
+ FIXED MU   =    1.995262      (log10 =  0.3000000     )
+ ROUGHNESS  =    1138.819    
+ CONVERGENCE FLAG =            0
+  
+  Stop : roughness is stable
+  Final RMS misfit =    4.797698    
+  Final roughness =    1138.819    
+  Final roughness change =   0.3330524     %

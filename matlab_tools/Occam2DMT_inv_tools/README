@@ -1,0 +1,59 @@
+Occam2DMT Matlab plotting routines
+
+Written by:
+
+Kerry Key
+Scripps Institution of Oceanography
+
+with several edits and rationalizations by David Myer.
+
+This work was funded by the:
+
+Seafloor Electromagnetic Methods Consortium
+at Scripps Institution of Oceanography
+
+Usage:
+
+The main program is plotOccam2DMT.m and all other codes are 
+called from the main model plot window.  
+
+Call the program by just typing 'plotOccam2DMT' in the Matlab 
+commands window.  Everything else is controlled by the plotting
+figure menu options.
+
+type 'help plotOccam2DMT' in Matlab to see about some other options.
+
+------------------------------------------------------------------
+MODIFICATIONS
+Modified by Eliana Vargas, 2026.
+------------------------------------------------------------------
+ 
+INSTALLATION
+ 
+1. In MATLAB, go to Home > Set Path.
+2. Click "Add with Subfolders..." and choose this folder.
+3. Click Save, then Close.
+ 
+ 
+PLOTTING MODEL RESPONSES
+ 
+   plotOccam2DMTResponse('RESP15.resp', 'data.dat')
+ 
+Optional inputs:
+ 
+   plotOccam2DMTResponse('RESP15.resp', 'data.dat', [0 0.45 0.74], 'linear')
+ 
+   3rd input = line colour (RGB)
+   4th input = 'log' (default) or 'linear'
+ 
+Data are plotted in black (TE = o, TM = x).
+TE model = dotted line, TM model = solida line.
+To change the line styles, edit lines 106 and 106 (TE_Style and TM_Style) of
+plotOccam2DMTResponse.m.
+
+  
+CHANGES FROM THE ORIGINAL
+ 
+- The 3rd input sets the line colour and the 4th sets the
+  resistivity scale.
+- TE and TM model lines have different styles.
